@@ -201,7 +201,7 @@ treatment effect (HTE) estimation.
 -   Other approaches for personalized causal predictions are provided by
     `r pkg("EffectTreat")` (exploiting correlation-based
     expressions), and for randomized data by
-    `r pkg("evalITR")`, and by `r pkg("CRE")` (exploration of heterogeneity patterns using an ensemble-of-trees approach).
+    `r pkg("evalITR")`, by `r pkg("CRE")` (exploration of heterogeneity patterns using an ensemble-of-trees approach), and by `r pkg("SortedEffects")` (estimation and inference methods for sorted causal effects and classification analysis).
 -   `r pkg("stepp")` provides diagnostic plots to explore
     *treatment-covariate interactions* for survival or generalized
     linear models, applicable for continuous, binomial and count data
