@@ -135,6 +135,8 @@ contact the maintainers.
     other subpopulations. 
     `r pkg("ivdesc")` gives descriptive statistics for the 
     complier, never-taker and always-taker subpopulations. 
+    `r pkg("ivcheck")` tests the exclusion and monotonicity assumptions
+    required for LATE identification.
     More details and a longer list of packages for
     IV methods can be found in `r view("Econometrics", "Instrumental variables")`
     in the `r view("Econometrics")` task view.
