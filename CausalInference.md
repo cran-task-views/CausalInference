@@ -252,9 +252,13 @@ Learn optimal policies via doubly robust empirical welfare maximization over tre
     partial correlations and *plausible causal paths*.
 
 In addition, `r pkg("dagitty", priority = "core")` provides
-methods to define different types of graphical models (cpdags, pdag,
-ect.) and to identify adjustment sets (a web-based graphical
-environment is also available: [DAGitty](http://dagitty.net)). The package `r pkg("ggdag")` produces plots of these causal diagrams from within R. The package package `r pkg("causalHyperGraph")` instead provides plots of causal hypergraphs for configurational comparative methods, the .
+methods to define different types of graphical models, such as CPDAGs and
+PDAGs, and to identify adjustment sets (a web-based graphical environment
+is also available: [DAGitty](http://dagitty.net)). `r pkg("ggdag")` produces
+plots of these causal diagrams from within R. `r pkg("caugi")` provides
+tools to build, modify, and visualize causal graphs, test d-separation and
+m-separation, and find covariate adjustment sets. `r pkg("causalHyperGraph")`
+provides plots of causal hypergraphs for configurational comparative methods.
 
 
 ### [Specific types of data]{#data}
