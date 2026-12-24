@@ -255,7 +255,10 @@ In addition, `r pkg("dagitty", priority = "core")` provides
 methods to define different types of graphical models, such as CPDAGs and
 PDAGs, and to identify adjustment sets (a web-based graphical environment
 is also available: [DAGitty](http://dagitty.net)). `r pkg("ggdag")` produces
-plots of these causal diagrams from within R. `r pkg("caugi")` provides
+plots of these causal diagrams from within R. `r pkg("metrodag")` draws
+causal DAGs, including dagitty and ggdag objects, as publication figures in
+a metro-map style, with a deterministic layout and export at journal column
+widths. `r pkg("caugi")` provides
 tools to build, modify, and visualize causal graphs, test d-separation and
 m-separation, and find covariate adjustment sets. `r pkg("causalHyperGraph")`
 provides plots of causal hypergraphs for configurational comparative methods.
